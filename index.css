@@ -1,6 +1,7 @@
 h1{font-size:40px}
 html, body {
     height: 100%;
+    background-color: #BCBCBC;
 }
 
 html {
@@ -9,8 +10,20 @@ html {
 }
 
 body {
-    display: table-cell;
-    vertical-align: middle;
+    font-family: 'Helvetica Neue';
+    font-weight: normal;
+    font-size: 55px;
+    text-align: right;
+    float: right;
+}
+
+#list {
+    float: right;
+    font-size: 32px;
+}
+
+#titles{
+    font-size: 32px;
 }
 ul{list-style:none;padding-left:0;margin:0}
 li{padding:5px;display:inline-block}
