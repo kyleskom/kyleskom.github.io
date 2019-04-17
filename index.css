@@ -1,4 +1,9 @@
 h1{font-size:40px}
+
+html {
+    background: url("city.jpg");
+}
+
 html, body {
     background-color: #BCBCBC;
 }
@@ -12,6 +17,7 @@ body {
     margin-top: 20%;
     overflow: hidden;
     padding-right: 75px;
+    background: none;
 }
 
 #name {
