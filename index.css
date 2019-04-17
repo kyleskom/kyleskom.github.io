@@ -2,9 +2,8 @@ h1{font-size:40px}
 
 html {
     background: url("citySmall.jpg");
-    height: auto;
-    width: auto;
     background-repeat: no-repeat;
+    background-size: auto;
 }
 
 html, body {
