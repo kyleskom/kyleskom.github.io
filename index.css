@@ -4,6 +4,7 @@ html {
     background: url("citySmall.jpg");
     height: auto;
     width: auto;
+    background-repeat: no-repeat;
 }
 
 html, body {
