@@ -1,4 +1,11 @@
 h1{font-size:40px}
+
+html {
+    background: url("citySmall.jpg");
+    height: auto;
+    width: auto;
+}
+
 html, body {
     background-color: #BCBCBC;
 }
@@ -12,6 +19,8 @@ body {
     margin-top: 20%;
     overflow: hidden;
     padding-right: 75px;
+    background: none;
+    color: #fffff4;
 }
 
 #name {
@@ -27,5 +36,13 @@ body {
     float: right;
 }
 
-ul{list-style:none;padding-left:0;margin:0}
-li{padding:5px;display:inline-block}
+ul {
+    list-style:none;
+    padding-left:0;
+    margin:0
+}
+
+li {
+    padding:5px;
+    display:inline-block
+}
