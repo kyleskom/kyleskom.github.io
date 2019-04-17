@@ -3,7 +3,7 @@ h1{font-size:40px}
 html {
     background: url("citySmall.jpg");
     background-repeat: no-repeat;
-    background-size: auto;
+    background-size: cover;
 }
 
 html, body {
