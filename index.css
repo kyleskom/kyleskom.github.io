@@ -17,12 +17,11 @@ body {
     font-weight: normal;
     text-align: right;
     float: right;
-    margin-right: 75px;
+    margin-right: 150px;
     margin-top: 20%;
     overflow: hidden;
-    padding-right: 75px;
     background: none;
-    color: #fffff4;
+    color: #fffffa;
 }
 
 #name {
@@ -41,10 +40,14 @@ body {
 ul {
     list-style:none;
     padding-left:0;
-    margin:0
+    margin:0;
+}
+
+.fa-2x {
+    color: #fffffa;
 }
 
 li {
     padding:5px;
-    display:inline-block
+    display:inline-block;
 }
