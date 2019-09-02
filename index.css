@@ -12,42 +12,87 @@ html, body {
     background-color: #BCBCBC;
 }
 
-body {
-    font-family: 'Helvetica Neue';
-    font-weight: normal;
-    text-align: right;
-    float: right;
-    margin-right: 150px;
-    margin-top: 20%;
-    overflow: hidden;
-    background: none;
-    color: #fffffa;
-}
+   @media screen and (min-width: 1024px) {
+    body {
+        font-family: 'Helvetica Neue';
+        font-weight: normal;
+        text-align: right;
+        float: right;
+        margin-right: 150px;
+        margin-top: 20%;
+        overflow: hidden;
+        background: none;
+        color: #fffffa;
+    }
+    
+    #name {
+        font-size: 60px;
+    }
+    
+    #titles{
+        font-size: 20px;
+    }
+    
+    #list {
+        font-size: 20px;
+        float: right;
+    }
+    
+    ul {
+        list-style:none;
+        padding-left:0;
+        margin:0;
+    }
+    
+    .fa-2x {
+        color: #fffffa;
+    }
+    
+    li {
+        padding:5px;
+        display:inline-block;
+    }
+  } 
 
-#name {
-    font-size: 60px;
-}
+@media screen and (max-width: 1023px) {
+    body {
+        font-family: 'Helvetica Neue';
+        font-weight: normal;
+ 
+        overflow: hidden;
+        background: none;
+        color: #fffffa;
+    }
+    
+    #name {
+        font-size: 60px;
+        padding-top: 25%;
+        text-align: center;
 
-#titles{
-    font-size: 20px;
-}
-
-#list {
-    font-size: 20px;
-    float: right;
-}
-
-ul {
-    list-style:none;
-    padding-left:0;
-    margin:0;
-}
-
-.fa-2x {
-    color: #fffffa;
-}
-
-li {
-    padding:5px;
-    display:inline-block;
-}
+    }
+    
+    #titles{
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    #list {
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    ul {
+        width: 100%;
+        margin: auto;
+        vertical-align: middle;
+    }
+    
+    .fa-2x {
+        color: #fffffa;
+    }
+    
+    li {
+        padding:5px;
+        display:inline-block;
+    }
+  }
