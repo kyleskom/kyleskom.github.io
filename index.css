@@ -59,7 +59,6 @@ html, body {
     body {
         font-family: 'Helvetica Neue';
         font-weight: normal;
- 
         overflow: hidden;
         background: none;
         color: #fffffa;
@@ -69,7 +68,6 @@ html, body {
         font-size: 60px;
         padding-top: 25%;
         text-align: center;
-
     }
     
     #titles{
@@ -102,7 +100,6 @@ html, body {
     body {
         font-family: 'Helvetica Neue';
         font-weight: normal;
- 
         overflow: hidden;
         background: none;
         color: #fffffa;
@@ -112,7 +109,6 @@ html, body {
         font-size: 50px;
         padding-top: 25%;
         text-align: center;
-
     }
     
     #titles{
