@@ -55,7 +55,7 @@ html, body {
     }
   } 
 
-@media screen and (max-width: 1023px) {
+@media screen and (max-width: 1023px) and (min-width: 380px) {
     body {
         font-family: 'Helvetica Neue';
         font-weight: normal;
@@ -67,6 +67,49 @@ html, body {
     
     #name {
         font-size: 60px;
+        padding-top: 25%;
+        text-align: center;
+
+    }
+    
+    #titles{
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    #list {
+        font-size: 20px;
+        text-align: center;
+    }
+    
+    ul {
+        width: 100%;
+        margin: auto;
+        vertical-align: middle;
+    }
+    
+    .fa-2x {
+        color: #fffffa;
+    }
+    
+    li {
+        padding:5px;
+        display:inline-block;
+    }
+  }
+
+  @media screen and (max-width: 379px) {
+    body {
+        font-family: 'Helvetica Neue';
+        font-weight: normal;
+ 
+        overflow: hidden;
+        background: none;
+        color: #fffffa;
+    }
+    
+    #name {
+        font-size: 50px;
         padding-top: 25%;
         text-align: center;
 
