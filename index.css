@@ -17,6 +17,19 @@ body {
     color: #fffffa;
 }
 
+#titles{
+    font-size: 20px;
+}
+
+.fa-2x {
+    color: #fffffa;
+}
+
+li {
+    padding:5px;
+    display:inline-block;
+}
+
 html, body {
     background-color: #BCBCBC;
 }
@@ -33,10 +46,6 @@ html, body {
         font-size: 60px;
     }
 
-    #titles{
-        font-size: 20px;
-    }
-
     #list {
         font-size: 20px;
         float: right;
@@ -46,15 +55,6 @@ html, body {
         list-style:none;
         padding:0;
         margin:0;
-    }
-
-    .fa-2x {
-        color: #fffffa;
-    }
-
-    li {
-        padding:5px;
-        display:inline-block;
     }
 } 
 
@@ -66,7 +66,6 @@ html, body {
     }
 
     #titles{
-        font-size: 20px;
         text-align: center;
     }
 
@@ -80,15 +79,6 @@ html, body {
         margin: auto;
         padding: 0px;
         vertical-align: middle;
-    }
-
-    .fa-2x {
-        color: #fffffa;
-    }
-
-    li {
-        padding:5px;
-        display:inline-block;
     }
 }
 
@@ -100,7 +90,6 @@ html, body {
     }
 
     #titles{
-        font-size: 20px;
         text-align: center;
     }
 
@@ -114,15 +103,6 @@ html, body {
         padding: 0px;
         margin: auto;
         vertical-align: middle;
-    }
-
-    .fa-2x {
-        color: #fffffa;
-    }
-
-    li {
-        padding:5px;
-        display:inline-block;
     }
 }
 
@@ -134,7 +114,6 @@ html, body {
     }
 
     #titles{
-        font-size: 20px;
         text-align: center;
     }
 
@@ -148,14 +127,5 @@ html, body {
         padding: 0px;
         margin: auto;
         vertical-align: middle;
-    }
-
-    .fa-2x {
-        color: #fffffa;
-    }
-
-    li {
-        padding:5px;
-        display:inline-block;
     }
 }
