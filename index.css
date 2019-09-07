@@ -9,21 +9,24 @@ html {
     height: 100%;
 }
 
+body {
+    font-family: 'Helvetica Neue';
+    font-weight: normal;
+    overflow: hidden;
+    background: none;
+    color: #fffffa;
+}
+
 html, body {
     background-color: #BCBCBC;
 }
 
 @media screen and (min-width: 1024px) {
     body {
-        font-family: 'Helvetica Neue';
-        font-weight: normal;
         text-align: right;
         float: right;
         margin-right: 150px;
         margin-top: 20%;
-        overflow: hidden;
-        background: none;
-        color: #fffffa;
     }
 
     #name {
@@ -56,14 +59,6 @@ html, body {
 } 
 
 @media screen and (max-width: 1023px) and (min-width: 380px) {
-    body {
-        font-family: 'Helvetica Neue';
-        font-weight: normal;
-        overflow: hidden;
-        background: none;
-        color: #fffffa;
-    }
-
     #name {
         font-size: 60px;
         padding-top: 25%;
@@ -98,14 +93,6 @@ html, body {
 }
 
 @media screen and (max-width: 379px) {
-    body {
-        font-family: 'Helvetica Neue';
-        font-weight: normal;
-        overflow: hidden;
-        background: none;
-        color: #fffffa;
-    }
-
     #name {
         font-size: 50px;
         padding-top: 25%;
@@ -140,14 +127,6 @@ html, body {
 }
 
 @media screen and (orientation:landscape) and (max-width: 1023px) and (min-width: 667px) {
-    body {
-        font-family: 'Helvetica Neue';
-        font-weight: normal;
-        overflow: hidden;
-        background: none;
-        color: #fffffa;
-    }
-
     #name {
         font-size: 50px;
         padding-top: 10%;
