@@ -1,0 +1,39 @@
+body {
+    font-family: 'Helvetica Neue';
+    font-weight: normal;
+    overflow: hidden;
+    background: none;
+    color: #fffffa;
+}
+
+#name {
+    font-size: 50px;
+    padding-top: 25%;
+    text-align: center;
+}
+
+#titles{
+    font-size: 20px;
+    text-align: center;
+}
+
+#list {
+    font-size: 20px;
+    text-align: center;
+}
+
+ul {
+    width: 100%;
+    padding: 0px;
+    margin: auto;
+    vertical-align: middle;
+}
+
+.fa-2x {
+    color: #fffffa;
+}
+
+li {
+    padding:5px;
+    display:inline-block;
+}

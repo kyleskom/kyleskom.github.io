@@ -13,170 +13,18 @@ html, body {
     background-color: #BCBCBC;
 }
 
-   @media screen and (min-width: 1024px) {
-    body {
-        font-family: 'Helvetica Neue';
-        font-weight: normal;
-        text-align: right;
-        float: right;
-        margin-right: 150px;
-        margin-top: 20%;
-        overflow: hidden;
-        background: none;
-        color: #fffffa;
-    }
-    
-    #name {
-        font-size: 60px;
-    }
-    
-    #titles{
-        font-size: 20px;
-    }
-    
-    #list {
-        font-size: 20px;
-        float: right;
-    }
-    
-    ul {
-        list-style:none;
-        padding:0;
-        margin:0;
-    }
-    
-    .fa-2x {
-        color: #fffffa;
-    }
-    
-    li {
-        padding:5px;
-        display:inline-block;
-    }
-  } 
+@media screen and (min-width: 1024px) {
+    @import "1024.css";
+} 
 
 @media screen and (max-width: 1023px) and (min-width: 380px) {
-    body {
-        font-family: 'Helvetica Neue';
-        font-weight: normal;
-        overflow: hidden;
-        background: none;
-        color: #fffffa;
-    }
-    
-    #name {
-        font-size: 60px;
-        padding-top: 25%;
-        text-align: center;
-    }
-    
-    #titles{
-        font-size: 20px;
-        text-align: center;
-    }
-    
-    #list {
-        font-size: 20px;
-        text-align: center;
-    }
-    
-    ul {
-        width: 100%;
-        margin: auto;
-        padding: 0px;
-        vertical-align: middle;
-    }
-    
-    .fa-2x {
-        color: #fffffa;
-    }
-    
-    li {
-        padding:5px;
-        display:inline-block;
-    }
-  }
+    @import "380.css";
+}
 
   @media screen and (max-width: 379px) {
-    body {
-        font-family: 'Helvetica Neue';
-        font-weight: normal;
-        overflow: hidden;
-        background: none;
-        color: #fffffa;
-    }
-    
-    #name {
-        font-size: 50px;
-        padding-top: 25%;
-        text-align: center;
-    }
-    
-    #titles{
-        font-size: 20px;
-        text-align: center;
-    }
-    
-    #list {
-        font-size: 20px;
-        text-align: center;
-    }
-    
-    ul {
-        width: 100%;
-        padding: 0px;
-        margin: auto;
-        vertical-align: middle;
-    }
-    
-    .fa-2x {
-        color: #fffffa;
-    }
-    
-    li {
-        padding:5px;
-        display:inline-block;
-    }
+      @import "379.css";
   }
 
   @media screen and (orientation:landscape) and (max-width: 1023px) and (min-width: 667px) {
-    body {
-        font-family: 'Helvetica Neue';
-        font-weight: normal;
-        overflow: hidden;
-        background: none;
-        color: #fffffa;
-    }
-    
-    #name {
-        font-size: 50px;
-        padding-top: 10%;
-        text-align: center;
-    }
-    
-    #titles{
-        font-size: 20px;
-        text-align: center;
-    }
-    
-    #list {
-        font-size: 20px;
-        text-align: center;
-    }
-    
-    ul {
-        width: 100%;
-        padding: 0px;
-        margin: auto;
-        vertical-align: middle;
-    }
-    
-    .fa-2x {
-        color: #fffffa;
-    }
-    
-    li {
-        padding:5px;
-        display:inline-block;
-    }
+    @import "landscape.css";
   }
