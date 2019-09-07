@@ -30,9 +30,9 @@ li {
     display:inline-block;
 }
 
-html, body {
+/* html, body {
     background-color: #BCBCBC;
-}
+} */
 
 @media screen and (min-width: 1024px) {
     body {
